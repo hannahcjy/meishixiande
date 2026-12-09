@@ -1,10 +1,10 @@
 {
  "game": "xbgd",
  "name": "星布谷地",
- "version": "2026.12.09",
- "source": "B 站星布谷地 wiki（图鉴/鱼类、图鉴/海岸生物）",
+ "version": "2026.12.09.1445",
+ "source": "B 站星布谷地 wiki（图鉴/鱼类、图鉴/海岸生物、植物）",
  "items": "items.json",
  "icons": "icons.zip",
- "size": 782865,
- "count": 234
+ "size": 1323435,
+ "count": 436
 }
