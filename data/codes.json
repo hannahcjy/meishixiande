@@ -1,0 +1,127 @@
+{
+  "updated": "2026-12-12",
+  "games": [
+    {
+      "id": "planet",
+      "name": "星布谷地",
+      "how": "游戏内：设置 → 账号 → 兑换码，奖励发到飞件箱",
+      "codes": [
+        {
+          "code": "XBGD1204",
+          "reward": "奇物海哨×10",
+          "expires": "2027-01-03 10:00",
+          "note": "公测前瞻码"
+        },
+        {
+          "code": "XBGD1204CC",
+          "reward": "开服小礼",
+          "expires": "",
+          "note": "TapTap 公布，社区整理，以游戏内为准"
+        },
+        {
+          "code": "MWDX1204",
+          "reward": "小海哨×1、露芽×60",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "XBGD666",
+          "reward": "碎钱×50、木材×3",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "XBGDYYDS",
+          "reward": "碎钱×50、碎石×3",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "XBGDhykbFX",
+          "reward": "好游快爆专属头像",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "XBGDtapHP",
+          "reward": "taptap专属头像",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "XBGD4399ICON",
+          "reward": "4399游戏盒专属头像",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "XBGDbzYY",
+          "reward": "B站专属头像",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "XBGDmysGZ",
+          "reward": "米游社专属头像",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "XBGDwbTT",
+          "reward": "微博专属头像",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "XBGDKLxhs",
+          "reward": "小红书专属头像",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "XBGDdyHAO",
+          "reward": "抖音专属头像",
+          "expires": "",
+          "note": ""
+        },
+        {
+          "code": "HANVT5WDAL86",
+          "reward": "碎钱×300、足迹×200",
+          "expires": "",
+          "note": "米游社活动码，以游戏内为准"
+        }
+      ]
+    },
+    {
+      "id": "genshin",
+      "name": "原神",
+      "how": "游戏内：派蒙菜单 → 设置 → 账户 → 兑换码",
+      "codes": []
+    },
+    {
+      "id": "starrail",
+      "name": "崩坏：星穹铁道",
+      "how": "游戏内：手机菜单 → 右上角三个点 → 兑换码",
+      "codes": [
+        {
+          "code": "7EBJM6NXLB28",
+          "reward": "星琼×100 等（三个都能领，共 300 星琼）",
+          "expires": "2026-12-14 00:00",
+          "note": "4.8 前瞻直播码"
+        },
+        {
+          "code": "6WTK4PNELT4C",
+          "reward": "星琼×100 等（三个都能领，共 300 星琼）",
+          "expires": "2026-12-14 00:00",
+          "note": "4.8 前瞻直播码"
+        },
+        {
+          "code": "UWTJ4N7W5SLG",
+          "reward": "星琼×100 等（三个都能领，共 300 星琼）",
+          "expires": "2026-12-14 00:00",
+          "note": "4.8 前瞻直播码"
+        }
+      ]
+    }
+  ]
+}

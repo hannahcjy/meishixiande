@@ -1,10 +1,10 @@
 {
  "game": "xbgd",
  "name": "星布谷地",
- "version": "2026.12.09.2319",
- "source": "B 站星布谷地 wiki（图鉴/鱼类、图鉴/海岸生物、植物、友邻资料卡）",
+ "version": "2026.12.14.1640",
+ "source": "B 站星布谷地 wiki（图鉴/鱼类、图鉴/海岸生物、植物、友邻资料卡、杂交、各花页面原产星系）",
  "items": "items.json",
  "icons": "icons.zip",
- "size": 1354708,
+ "size": 1360138,
  "count": 446
 }
